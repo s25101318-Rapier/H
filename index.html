@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bernard | College Student</title>
+  <meta name="description" content="Portfolio of Bernard, a college student.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main">
+      <a href="index.html" class="logo" aria-label="Home">Bernard<span>.</span></a>
+      <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links">
+        <a href="index.html" class="active" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="shape s1" aria-hidden="true"></div>
+      <div class="shape s2" aria-hidden="true"></div>
+      <div class="shape s3" aria-hidden="true"></div>
+      <div class="container">
+        <p class="hero-hello">Hey there, I'm</p>
+        <div class="hero-name">
+          <div class="profile" data-tilt>
+            <span class="profile-initials" aria-hidden="true">BN</span>
+            <img src="images/profile.jpg" alt="Photo of Bernard" onerror="this.remove()">
+            <span class="profile-wave" aria-hidden="true">👋</span>
+          </div>
+          <h1 data-split>Bernard</h1>
+        </div>
+        <p class="hero-sub">I'm a <strong> 2nd Year College Student</strong></p> 
+        <p class="hero-sub">under the <strong>Information Management</strong> program.</p>
+        <div class="btn-row">
+          <a href="projects.html" class="btn" data-magnetic>See my projects</a>
+          <a href="contact.html" class="btn ghost" data-magnetic>Say hello</a>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <h2 class="reveal">Featured work</h2>
+        <p class="reveal" style="color:var(--muted);margin-bottom:2.5rem">A few things I've made recently.</p>
+
+        <div class="grid cols-3">
+          <a href="#" class="card reveal" data-tilt data-category="web">
+            <div class="thumb t1"><span>🛒</span></div>
+            <div class="body">
+              <h3>Corner Shop</h3>
+              <p>Replace this text with your project.</p>
+              <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span></div>
+            </div>
+          </a>
+          <a href="#" class="card reveal" data-tilt data-category="app">
+            <div class="thumb t2"><span>✅</span></div>
+            <div class="body">
+              <h3>Daily Tasks</h3>
+              <p>Replace this text with your project.</p>
+              <div class="tags"><span class="tag">JavaScript</span></div>
+            </div>
+          </a>
+          <a href="#" class="card reveal" data-tilt data-category="design">
+            <div class="thumb t3"><span>🎨</span></div>
+            <div class="body">
+              <h3>Brand Kit</h3>
+              <p>Replace this text with your project.</p>
+              <div class="tags"><span class="tag">Figma</span></div>
+            </div>
+          </a>
+        </div>
+
+        <div class="btn-row reveal">
+          <a href="projects.html" class="btn ghost" data-magnetic>View all projects</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2>Have an idea? Let's build it.</h2>
+          <p>I'm open to freelance work, internships and collaborations.</p>
+          <a href="contact.html" class="btn" data-magnetic>Get in touch</a>
+        </div>
+      </div>
+    </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+        <p>&copy; <span id="year">2026</span> Your Name. All rights reserved.</p>
+      </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
