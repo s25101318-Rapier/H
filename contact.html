@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Bernard</title>
+  <meta name="description" content="Get in touch with Bernard.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main">
+      <a href="index.html" class="logo" aria-label="Home">Bernard<span>.</span></a>
+      <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html" class="active" aria-current="page">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <h1 style="font-size:clamp(2.6rem,7vw,5rem)">Contact</h1>
+        <p>Got a project or just want to say hi? Send me a message.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:2rem">
+      <div class="container contact-grid">
+        <form id="contact-form" class="reveal" novalidate>
+          <div class="field">
+            <input type="text" id="name" name="name" placeholder=" " autocomplete="name" required>
+            <label for="name">Your name</label>
+            <p class="msg"></p>
+          </div>
+          <div class="field">
+            <input type="email" id="email" name="email" placeholder=" " autocomplete="email" required>
+            <label for="email">Your email</label>
+            <p class="msg"></p>
+          </div>
+          <div class="field">
+            <textarea id="message" name="message" placeholder=" " required></textarea>
+            <label for="message">Your message</label>
+            <p class="msg"></p>
+          </div>
+          <button type="submit" class="btn" data-magnetic>Send message</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="contact-list reveal">
+          <a class="contact-link" href="mailto:you@example.com"><span class="ico">✉️</span><span>Email<small>bernardlutherabear@gmail.com</small></span></a>
+          <a class="contact-link" href="https://github.com/s25101318-Rapier" target="_blank" rel="noopener noreferrer"><span class="ico">💻</span><span>GitHub<small>github.com/s25101318-Rapier</small></span></a>
+          <a class="contact-link" href="https://www.instagram.com/009purplefrost?fqnt=MWg2YjczNWV2Y20xYg%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer"><span class="ico">📸</span><span>Instagram<small>711SawaNo.4</small></span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Bernard Luther Abear. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
